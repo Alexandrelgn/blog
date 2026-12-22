@@ -2202,8 +2202,13 @@ ${buildArticleBodyHtml()}
         }
     }
 
+    /** Domaines personnalisés : dépôt (propriétaire/nom) → adresse publique du site */
+    const GH_CUSTOM_DOMAINS = { 'alexandrelgn/blog': 'https://alexandre.ligneul.dev/' };
+
     /** Adresse publique probable du site sur GitHub Pages */
     function ghPagesUrl(s, path) {
+        const custom = GH_CUSTOM_DOMAINS[`${s.owner}/${s.repo}`.toLowerCase()];
+        if (custom) return custom + path;
         const userSite = s.repo.toLowerCase() === `${s.owner.toLowerCase()}.github.io`;
         return `https://${s.owner.toLowerCase()}.github.io/${userSite ? '' : s.repo + '/'}${path}`;
     }

@@ -1,9 +1,9 @@
 {
   "button": {
-    "visible": true,
+    "visible": false,
     "label": "Mon CV",
     "url": "assets/pdf/CV_Alexandre.pdf",
-    "newTab": false
+    "newTab": true
   },
   "photo": {
     "src": "https://res.cloudinary.com/dpggjkaj4/image/upload/v1773091073/FullSizeRender_VSCO_hq8zwb.jpg",
@@ -14,5 +14,6 @@
     "zoom": 1,
     "mobileRatio": "hidden"
   },
-  "email": "alexandre.ligneul@efj.fr"
+  "email": "alexandre.ligneul@efj.fr",
+  "instagram": "alexandrelgn"
 }
